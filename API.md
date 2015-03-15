@@ -1,8 +1,10 @@
-##Foursquare Explore API
+#Foursquare Explore API
+
+Let's dig into the Foursquare API. We are looking at the "Explore" endpoint because we want access a list of recommended venues near a user's location.  
 
 As it goes with building iOS apps, the details of these steps are crucial to follow. However, when writing the code, sometimes you have to improvise. 
 
-#SETUP
+##SETUP
 
 1. Before starting your project in XCode, sign up for the API that you want to access. In this case, I wanted to dig into the Foursquare API. I started here: https://foursquare.com/developers/ where I connected my personal Foursquare account and obtained the required "Client id" and "Client secret" keys. 
 
@@ -28,5 +30,28 @@ Here is what you are now accessing with CocoaPods: https://github.com/CocoaPods/
 
 Close your Xcode project. Go to the project folder, and open the workspace file (.xcworkspace).
 
-## 
+##VIEW CONTROLLER
+
+Create a new view controller (i.e. VenueViewController), class & ID it for good practice. Embed it in a navigation controller, and set the navigation controller as the initial view controller.
+
+In Storyboard, add a UITableView and create an outlet called tableView.
+
+Create a property for the API data at the top of the class. This varies from service to service. So, the way we will access Foursquare differs from how you might access Instagram or Rotten Tomatoes, etc. 
+
+class PhotosViewController: UIViewController {
+var items: [NSDictionary]! = []
+
+Now, in viewDidLoad, we can fire a network request for data. Steal this code:
+https://gist.github.com/tamez/c7207ef27b6a0413fa3d
+
+Be sure to replace the client id and client secret keys with your own.
+println(url) should print the API response in your console. If so, congratulations. You have tapped into Foursquare's Explore API and completed this milestone. 
+
+Next, we will put that data into our table view. 
+
+##TABLE VIEW
+
+Create a custom table cell. To do this, drag in a table cell, create a new file that is of class UITableViewCell, and name it VenueViewCell. Type VenueViewCell into the table cell class and identifier. Add a UILabel to display the venue name. 
+
+Follow the guide for setting up a UITableView. Guide: Using UITableView.
 
