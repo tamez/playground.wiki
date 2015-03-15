@@ -54,4 +54,10 @@ Next, we will put that data into our table view.
 Create a custom table cell. To do this, drag in a table cell, create a new file that is of class UITableViewCell, and name it VenueViewCell. Type VenueViewCell into the table cell class and identifier. Add a UILabel to display the venue name. 
 
 Follow the guide for setting up a UITableView. Guide: Using UITableView.
+Additionally, you must configure your custom cell with your data. Refer to how you unwrapped your dictionary, and see how we did it here: https://gist.github.com/tamez/6eddc22bb43dfdca6f16
+
+Here is the what your simulator should look like now. 
+
+Next, we'll combine this work with Map Kit!
+
 
