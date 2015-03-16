@@ -17,14 +17,13 @@ Open Terminal and type rvm. If you see rvm: command not found, you're not using 
 
 Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. (See Image) and create a new file named "Podfile". In that file, add 2 lines:
 
-use_frameworks!
-
+use_frameworks!  
 pod "AFNetworking"
 
-Install your pod
-Go back to Terminal, and go to your project directory on your machine. Run "pod install". You should see:
-Installing AFNetworking
-[!] Please close any current Xcode sessions and use `MyProject.xcworkspace` for this project from now on.
+Install your pod.  
+Go back to Terminal, and go to your project directory on your machine. Run "pod install". You should see:  
+Installing AFNetworking  
+[!] Please close any current Xcode sessions and use `MyProject.xcworkspace` for this project from now on.  
 *If you happen to get stuck on "Analyzing dependencies", go here for a fix: http://goo.gl/hLOMx8
 
 Here is what you are now accessing with CocoaPods: https://github.com/CocoaPods/Specs.git
