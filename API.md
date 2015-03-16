@@ -20,8 +20,8 @@ b. Create a Podfile. To do this, go to your Project Manager on the left, and con
 ![Create Podfile](https://github.com/tamez/playground/blob/master/images/how-to-podfile.jpg)
 
 c. In that file, add 2 lines:  
-    use_frameworks!  
-    pod "AFNetworking"
+`use_frameworks!  `
+`pod "AFNetworking"`
 
 d. Install your pod.  
 Go back to Terminal, and go to your project directory on your machine. Run "pod install". You should see:  
