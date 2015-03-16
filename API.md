@@ -10,20 +10,20 @@ As it goes with building iOS apps, the details of the steps are crucial to follo
 
 2. Create a new XCode project and install CocoaPods. http://cocoapods.org/
 
-I installed CocoaPods through Terminal on my MacBook.  
+a. I installed CocoaPods through Terminal on my MacBook.  
 * Run "gem install cocoapods" if you're using rvm.  
 * Run "sudo gem install cocoapods" if you're not using rvm.  
 Open Terminal and type rvm. If you see rvm: command not found, you're not using rvm. 
 
-Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. Create a new file named "Podfile".
+b. Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. Create a new file named "Podfile".
 
 ![Create Podfile](https://github.com/tamez/playground/blob/master/images/how-to-podfile.jpg)
 
-In that file, add 2 lines:  
-use_frameworks!  
-pod "AFNetworking"
+c. In that file, add 2 lines:  
+    use_frameworks!  
+    pod "AFNetworking"
 
-Install your pod.  
+d. Install your pod.  
 Go back to Terminal, and go to your project directory on your machine. Run "pod install". You should see:  
 Installing AFNetworking  
 [!] Please close any current Xcode sessions and use `MyProject.xcworkspace` for this project from now on.  
