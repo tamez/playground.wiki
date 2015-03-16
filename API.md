@@ -44,12 +44,12 @@ Now, we are ready to talk to Foursquare's API.
 
 3. Create a property for the API data at the top of the class. This varies from service to service. So, the way we will access Foursquare here differs from how you might access Instagram or Rotten Tomatoes, etc. 
 
-class PhotosViewController: UIViewController {   
-var items: [NSDictionary]! = [] // This is your property
+`class PhotosViewController: UIViewController {`  
+`var items: [NSDictionary]! = [] // This is your property`
 
-4. Now, in viewDidLoad, we can fire a network request for data. Steal this code, and replace the client id and client secret keys with your own. https://gist.github.com/tamez/c7207ef27b6a0413fa3d
+Now, in viewDidLoad, we can fire a network request for data. Steal this code, and replace the client id and client secret keys with your own. https://gist.github.com/tamez/c7207ef27b6a0413fa3d
 
-5. println(url) should print the API response in your console. If so, congratulations. You have tapped into Foursquare's Explore API and completed this milestone. 
+println(url) should print the API response in your console. If so, congratulations. You have tapped into Foursquare's Explore API and completed this milestone. 
 
 Next, we will put that data into our table view. 
 
