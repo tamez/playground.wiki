@@ -21,9 +21,12 @@ We will be adding one or both of the following keys to your Info.plist file.
 
 ##Create the Location Manager
 
-In the Project Navigator, go to AppDelegate.swift
+1. In the Project Navigator, go to AppDelegate.swift
 
-import CoreLocation
+2. Import CoreLocation and MapKit.
+`import UIKit`
+`import CoreLocation`
+`import MapKit`
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
