@@ -61,9 +61,12 @@ Next, we will put that data into our table view.
 
 2. Add a UILabel to the table cell. This is where the venue name will be displayed. 
 
-Follow the guide for setting up a UITableView. Guide: Using UITableView.
-Additionally, you must configure your custom cell with your data. Refer to how you unwrapped your dictionary, and see how we did it here: https://gist.github.com/tamez/6eddc22bb43dfdca6f16
+3. Follow the CodePath [UITableView](http://courses.codepath.com/courses/ios_for_designers/pages/using_uitableview).
 
-Here is the what your simulator should look like now. 
+4. Additionally, you must configure your custom cell with your data. Refer to how we unwrapped the data in the Foursquare dictionary, and see how we did it here: https://gist.github.com/tamez/6eddc22bb43dfdca6f16
 
-Next, we'll combine this work with Map Kit!
+Your simulator should look something like this:
+
+![Foursquare API iOS simulator](https://github.com/tamez/playground/blob/master/images/how-to-simulator-venues.jpg?raw=true) 
+
+**Next, we'll combine this work with Map Kit. **
