@@ -47,6 +47,7 @@ Now, we are ready to talk to Foursquare's API.
 `class PhotosViewController: UIViewController {`  
 `var items: [NSDictionary]! = [] // This is your property`
 
+
 4. Now, in viewDidLoad, we can fire a network request for data. Steal this code, and replace the client id and client secret keys with your own. https://gist.github.com/tamez/c7207ef27b6a0413fa3d
 
 5. println(url) should print the API response in your console. If so, congratulations. You have tapped into Foursquare's Explore API and completed this milestone. 
@@ -69,4 +70,4 @@ Your simulator should look something like this:
 
 ![Foursquare API iOS simulator](https://github.com/tamez/playground/blob/master/images/how-to-simulator-venues.jpg?raw=true) 
 
-**Next, we'll combine this work with Map Kit. **
+###Next, we'll combine this work with Map Kit.
