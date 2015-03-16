@@ -21,28 +21,32 @@ We will be adding one or both of the following keys to your Info.plist file.
 
 ##Create the Location Manager
 
-1. In the Project Navigator, go to AppDelegate.swift
+1. Go to your view controller (i.e. VenueViewController)
 
 2. Import CoreLocation and MapKit.
-`import UIKit`
-`import CoreLocation`
+`import UIKit`  
+`import CoreLocation`  
 `import MapKit`
 
+3. Add the Delegate  
 @UIApplicationMain
-class AppDelegate: UIResponder, UIApplicationDelegate {
-    var window: UIWindow?
-    var locationManager: CLLocationManager! = CLLocationManager()
+class AppDelegate: UIResponder, UIApplicationDelegate, CLLocationManagerDelegate {
 
-Step 4: Request permission
+4. Create a locationManager variable under your window.
+var window: UIWindow?
+var locationManager: CLLocationManager! = CLLocationManager()
 
-locationManager.requestAlwaysAuthorization()
-Step 5: Start Updating Location
+5. Request authorization, set the delegate to self, and start updating location. In viewDidLoad:
+`locationManager.requestAlwaysAuthorization()`  
+`locationManager.delegate = self`  
+`locationManager.startUpdatingLocation()`
 
-locationManager.startUpdatingLocation()
-Step 6: Implement Location Delegate
+6. Implement Location Delegate
 
-func locationManager(manager: CLLocationManager!, didUpdateLocations locations: [AnyObject]!) {
-    var location = locations[0] as CLLocation
+`func locationManager(manager: CLLocationManager!, didUpdateLocations locations: [AnyObject]!) {`
+    `var location = locations[0] as CLLocation`
 
-    println(location)
-}
+    `println(location) // To confirm functionality `
+`}`
+
+Check your output. You should see location's latitude and longitude coordinates for the location we entered earlier at Zynga HQ.
