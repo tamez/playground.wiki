@@ -27,6 +27,7 @@ d. Install your pod.
 Go back to Terminal, and go to your project directory on your machine. Run "pod install". You should see:  
 `Installing AFNetworking `  
 `[!] Please close any current Xcode sessions and use `MyProject.xcworkspace` for this project from now on. `  
+
 *If you happen to get stuck on "Analyzing dependencies", go here for a fix: http://goo.gl/hLOMx8
 
 Here is what you are now accessing with CocoaPods: https://github.com/CocoaPods/Specs.git
@@ -35,20 +36,18 @@ Close your Xcode project. Go to the project folder, and open the workspace file 
 
 ##VIEW CONTROLLER
 
-Create a new view controller (i.e. VenueViewController), class & ID it for good practice. Embed it in a navigation controller, and set the navigation controller as the initial view controller.
+1. Create a new view controller (i.e. VenueViewController), class & ID it for good practice. Embed it in a navigation controller, and set the navigation controller as the initial view controller.
 
-In Storyboard, add a UITableView and create an outlet called tableView.
+2. In Storyboard, add a UITableView and create an outlet called tableView.
 
-Create a property for the API data at the top of the class. This varies from service to service. So, the way we will access Foursquare differs from how you might access Instagram or Rotten Tomatoes, etc. 
+3. Create a property for the API data at the top of the class. This varies from service to service. So, the way we will access Foursquare here differs from how you might access Instagram or Rotten Tomatoes, etc. 
 
-class PhotosViewController: UIViewController {
-var items: [NSDictionary]! = []
+`class PhotosViewController: UIViewController {`  
+`var items: [NSDictionary]! = [] // This is your property`
 
-Now, in viewDidLoad, we can fire a network request for data. Steal this code:
-https://gist.github.com/tamez/c7207ef27b6a0413fa3d
+4. Now, in viewDidLoad, we can fire a network request for data. Steal this code, and replace the client id and client secret keys with your own. https://gist.github.com/tamez/c7207ef27b6a0413fa3d
 
-Be sure to replace the client id and client secret keys with your own.
-println(url) should print the API response in your console. If so, congratulations. You have tapped into Foursquare's Explore API and completed this milestone. 
+5. println(url) should print the API response in your console. If so, congratulations. You have tapped into Foursquare's Explore API and completed this milestone. 
 
 Next, we will put that data into our table view. 
 
@@ -62,4 +61,3 @@ Additionally, you must configure your custom cell with your data. Refer to how y
 Here is the what your simulator should look like now. 
 
 Next, we'll combine this work with Map Kit!
-
