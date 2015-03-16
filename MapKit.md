@@ -1,18 +1,27 @@
 #MapKit + Foursquare Explore API
 
-Step 1: Add the Location Framework
+##Add the Location Framework
 
-In build phases, add the location framework.
+1. In Project Navigator, click on your project name. Click the "Build Phases" item, and open up "Link Binary with Libraries".
 
-Step 2: Identifying the desired location permission
+2. Find the MapKit framework, and add it.
 
-So the first thing you need to do is to add one or both of the following keys to your Info.plist file:
+3. Find the CoreLocation framework, and add it.
 
-NSLocationWhenInUseUsageDescription
-NSLocationAlwaysUsageDescription
-Step 3: Create the location manager
+##Identify the Location Permission
 
-In the app delegate,
+We will be adding one or both of the following keys to your Info.plist file.
+
+1. Go to your Project Navigator, and open up the Supporting Files folder. Click "Info.plist".
+
+2. In the "Information Property List", click the add icon to add these two keys and a message string:
+
+`NSLocationWhenInUseUsageDescription`  
+`NSLocationAlwaysUsageDescription`
+
+##Create the Location Manager
+
+In the Project Navigator, go to AppDelegate.swift
 
 import CoreLocation
 
