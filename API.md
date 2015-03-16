@@ -18,6 +18,7 @@ Open Terminal and type rvm. If you see rvm: command not found, you're not using 
 Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. (See Image) and create a new file named "Podfile". In that file, add 2 lines:
 
 use_frameworks!
+
 pod "AFNetworking"
 
 Install your pod
