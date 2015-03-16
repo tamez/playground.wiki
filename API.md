@@ -17,7 +17,7 @@ Open Terminal and type rvm. If you see rvm: command not found, you're not using 
 
 Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. Create a new file named "Podfile".
 
-![Create Podfile](https://github.com/tamez/playground/blob/master/images/how-to-podfile.tiff)
+![Create Podfile](https://github.com/tamez/playground/blob/master/images/how-to-podfile.jpg)
 
 In that file, add 2 lines:  
 use_frameworks!  
