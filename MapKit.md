@@ -50,3 +50,38 @@ var locationManager: CLLocationManager! = CLLocationManager()
 `}`
 
 Check your output. You should see location's latitude and longitude coordinates for the location we entered earlier at Zynga HQ.
+
+##Add the Map to Storyboard
+
+You already added MapKit, so now you can easily add a map to your storyboard.
+
+1. Go to your Object Library and drag in MapKit View to your view controller. You can put it above your table cell view, and increase the maps size within the Ruler tab. We'll want to call this, so create an outlet called "mapView".
+
+Your simulator should now look something like this:
+
+2. Now, we want to zoom in to the user's location on the map. 
+
+a. Enable user location in the viewDidLoad
+`mapView.showsUserLocation = true`
+
+b. In the locationManager function, set the size of the map coordinates and animate the zoom.
+`var region = MKCoordinateRegionMakeWithDistance(location.coordinate, 2000, 2000)`  
+` mapView.setRegion(region, animated: true)`
+
+c. Run your simulator. The map should zoom into your set location and give you nearby venues in the table view.
+
+## Unique Location
+
+We are still pulling a set location from Zynga HQ. Let's match the location to our user's actual location.
+
+1. Remember in Part I when we fired the request for network data from Foursquare. Go back and wrap the entire block of code into a function.
+
+`func fetchingVenues(latitude: Double, longitude: Double) {`  
+`// HACK THE NETWORK REQUEST`
+
+2. Update the var latitudeLong:
+
+`var latitudeLong = "37.770802,-122.403902" // Before: Zynga HQ in CA`  
+to  
+`var latitudeLong = "\(latitude),\(longitude)" // After`
+
