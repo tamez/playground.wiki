@@ -25,8 +25,8 @@ c. In that file, add 2 lines:
 
 d. Install your pod.  
 Go back to Terminal, and go to your project directory on your machine. Run "pod install". You should see:  
-Installing AFNetworking  
-[!] Please close any current Xcode sessions and use `MyProject.xcworkspace` for this project from now on.  
+`Installing AFNetworking `  
+`[!] Please close any current Xcode sessions and use `MyProject.xcworkspace` for this project from now on. `  
 *If you happen to get stuck on "Analyzing dependencies", go here for a fix: http://goo.gl/hLOMx8
 
 Here is what you are now accessing with CocoaPods: https://github.com/CocoaPods/Specs.git
