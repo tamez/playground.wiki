@@ -36,6 +36,8 @@ Close your Xcode project. Go to the project folder, and open the workspace file 
 
 ##VIEW CONTROLLER
 
+Now, we are ready to talk to Foursquare's API. 
+
 1. Create a new view controller (i.e. VenueViewController), class & ID it for good practice. Embed it in a navigation controller, and set the navigation controller as the initial view controller.
 
 2. In Storyboard, add a UITableView and create an outlet called tableView.
