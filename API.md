@@ -10,13 +10,16 @@ As it goes with building iOS apps, the details of the steps are crucial to follo
 
 2. Create a new XCode project and install CocoaPods. http://cocoapods.org/
 
-* I installed CocoaPods through Terminal on my MacBook.  
-Run "gem install cocoapods" if you're using rvm.  
-Run "sudo gem install cocoapods" if you're not using rvm.  
+I installed CocoaPods through Terminal on my MacBook.  
+* Run "gem install cocoapods" if you're using rvm.  
+* Run "sudo gem install cocoapods" if you're not using rvm.  
 Open Terminal and type rvm. If you see rvm: command not found, you're not using rvm. 
 
-Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. (See Image) and create a new file named "Podfile". In that file, add 2 lines:
+Create a Podfile. To do this, go to your Project Manager on the left, and control + click on your project name. Create a new file named "Podfile".
 
+![Create Podfile](https://github.com/tamez/playground/blob/master/images/how-to-podfile.tiff)
+
+In that file, add 2 lines:  
 use_frameworks!  
 pod "AFNetworking"
 
@@ -59,5 +62,4 @@ Additionally, you must configure your custom cell with your data. Refer to how y
 Here is the what your simulator should look like now. 
 
 Next, we'll combine this work with Map Kit!
-
 
