@@ -1,4 +1,9 @@
-#MapKit + Foursquare Explore API
+#Map Kit + Core Location 
+
+This is Part II of a tutorial on how to integrate APIs, location, and maps into your iOS apps. In [Part I, we tapped into the Foursquare API](https://github.com/tamez/playground/wiki/Location-I:-Foursquare-API) and displayed venue data in a table view. Now, we will use the native iOS Map Kit, Core Location, and Swift language to take it a step further. 
+
+Big thanks to [Tim Lee](https://twitter.com/timothy1ee) for walking me through this process and [Joseph Anderson](https://twitter.com/Anderson760) for teaching designers how to write code and build apps for iOS. You can find them both at [CodePath](https://codepath.com/).
+
 
 ##Add the Location Framework
 
