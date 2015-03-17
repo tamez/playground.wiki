@@ -106,6 +106,6 @@ to
 +5. Finally, you may notice that there is a lot of output because we are pinging the Foursquare API very frequently. Add this line to your locationManager func to stop updating the location and keep Foursquare on your good side.  
 `locationManager.stopUpdatingLocation()`
 
-###If everything is working, then you have completed this exercise. The Foursquare API + MapKit are some powerful tools to add to your belt. Enjoy using them, and feel free to share your project with me on Twitter @dannytamez. 
+###If everything is working, then you have completed this exercise. The Foursquare API + MapKit are some powerful tools to add to your belt. Enjoy using them, and feel free to share your project with me on Twitter [@dannytamez](https://twitter.com/dannytamez). 
 
 ![iOS MapKit Location Foursquare](https://github.com/tamez/playground/blob/master/images/location2/location-zoom-simulator.jpg?raw=true)
