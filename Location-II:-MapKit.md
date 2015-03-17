@@ -13,6 +13,8 @@ Big thanks to [Tim Lee](https://twitter.com/timothy1ee) for walking me through t
 
 3. Find the CoreLocation framework, and add it.
 
+![Add Map Kit Framework iOS](https://github.com/tamez/playground/blob/master/images/location2/how-to-framework.jpg?raw=true)
+
 ##Identify the Location Permission
 
 We will be adding one or both of the following keys to your Info.plist file.
@@ -28,7 +30,8 @@ We will be adding one or both of the following keys to your Info.plist file.
 
 1. Go to your view controller (i.e. VenueViewController)
 
-2. Import CoreLocation and MapKit.
+2. Import CoreLocation and MapKit.  
+
 `import UIKit`  
 `import CoreLocation`  
 `import MapKit`
@@ -41,7 +44,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate, CLLocationManagerDelegate
 var window: UIWindow?
 var locationManager: CLLocationManager! = CLLocationManager()
 
-5. Request authorization, set the delegate to self, and start updating location. In viewDidLoad:
+5. Request authorization, set the delegate to self, and start updating location. In viewDidLoad:  
+
 `locationManager.requestAlwaysAuthorization()`  
 `locationManager.delegate = self`  
 `locationManager.startUpdatingLocation()`
@@ -64,6 +68,8 @@ You already added MapKit, so now you can easily add a map to your storyboard.
 
 Your simulator should now look something like this:
 
+![iOS Map Simulator](https://github.com/tamez/playground/blob/master/images/location2/how-to-location-map-sim.jpg?raw=true)
+
 2. Now, we want to zoom in to the user's location on the map. 
 
 a. Enable user location in the viewDidLoad
@@ -79,7 +85,7 @@ c. Run your simulator. The map should zoom into your set location and give you n
 
 We are still pulling a set location from Zynga HQ. Let's match the location to our user's actual location.
 
-1. Remember in Part I when we fired the request for network data from Foursquare. Go back and wrap the entire block of code into a function.
+1. Remember in [Part I](https://github.com/tamez/playground/wiki/Location-I:-Foursquare-API#view-controller) when we fired the request for network data from Foursquare? Go back and wrap the entire block of code into a function.
 
 `func fetchingVenues(latitude: Double, longitude: Double) {`  
 `// HACK THE NETWORK REQUEST`
