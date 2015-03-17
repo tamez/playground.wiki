@@ -2,9 +2,11 @@
 
 Let's dig into the Foursquare API. We are looking at the "Explore" endpoint because we want to access a list of recommended venues in a particular category near a user's location. You can use these methods to access many API's, but your code will need to modified case by case. 
 
-This is Part I, where I'll show you how to access the Foursquare API. Once complete, you can move on to [iOS Swift Map Kit Core Location](https://github.com/tamez/playground/wiki/Location-II:-MapKit), where we will display the data with the user's location on a map. 
+This is Part I, where I'll show you how to access the Foursquare API. Once complete, you can move on to [Part II: Map Kit](https://github.com/tamez/playground/wiki/Location-II:-MapKit), where we will display the data with the user's location on a map. 
 
 As it goes with building iOS apps, the details of these steps are crucial to follow. However, when writing the code, you will likely need to improvise at some point.
+
+Big thanks to [Tim Lee](https://twitter.com/timothy1ee) for walking me through this process and [Joseph Anderson](https://twitter.com/Anderson760) for teaching designers how to write code and build apps for iOS. You can find them both at [CodePath](https://codepath.com/).
 
 ##SETUP
 
