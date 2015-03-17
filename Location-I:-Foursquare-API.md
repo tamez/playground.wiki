@@ -73,4 +73,4 @@ Your simulator should look something like this:
 
 ![Foursquare API iOS simulator](https://github.com/tamez/playground/blob/master/images/how-to-simulator-venues.jpg?raw=true) 
 
-###Next, we'll add [Map Kit and Core Location to our app.](https://github.com/tamez/playground/wiki/Location-II:-MapKit).
+###Next, we'll add [Map Kit and Core Location to our app](https://github.com/tamez/playground/wiki/Location-II:-MapKit).
