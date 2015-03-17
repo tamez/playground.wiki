@@ -85,3 +85,12 @@ We are still pulling a set location from Zynga HQ. Let's match the location to o
 to  
 `var latitudeLong = "\(latitude),\(longitude)" // After`
 
+3. Go down to your locationManager function, and add this line:
+`fetchingVenues(location.coordinate.latitude, longitude: location.coordinate.longitude)`
+
+4. Run your simulator. Go to menu / debug / location. You should play around with these options to see how it affects the data that we are pulling from Foursquare.
+
+5. Finally, you may notice that there is a lot of output because we are pinging the Foursquare API very frequently. Add this line to your locationManager func to stop updating the location.  
+`locationManager.stopUpdatingLocation()`
+
+###If everything is working, then you have completed this exercise. The Foursquare API + MapKit are some powerful tools to add to your belt. Enjoy using them, and feel free to share your project with me on Twitter @dannytamez. 
